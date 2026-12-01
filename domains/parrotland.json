@@ -1,1 +1,10 @@
-
+{
+  "owner": {
+    "username": "virex101",
+    "email": "maksimka24i8373@pmail.com"
+  },
+  "record": {
+    "A": "199.83.103.216:25733",
+    "SRV": "_minecraft._tcp.parrotland.creepers.sbs"
+  }
+}
