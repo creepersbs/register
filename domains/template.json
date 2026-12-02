@@ -21,7 +21,7 @@
         "TXT": "thi_is_an_example_verification=012345678910 (it's usually a domain verification, if your service (ex: VERCEL) requires you to verify your subdomain by inserting a _vercel record under the main domain then in your fork edit @.json adding a spare_record_(yoursubdomain) asking for a TXT record, it should look like this: ''spare_record_template: ['TXT', '_vercel', 'vc-domain-verify=code']''",
         "SRV": [                                                                                                                        
             { "content": "_minecraft._tcp.mcsrv", "priority": 1, "weight": 1, "ttl": "auto", "port": "25565" , "target": "a-record-that-has-mc-server.anydomain.tld (this one (mcsrv.template.domain.tld) specifically points to a Minecraft Java server using TCP as example)" },
-            { "content": "_a_srv.record", "priority": 20, "weight": 10, "ttl": "auto", "port": 5061, "target": "srv.anydomain.tld (points to server, VoIP servers, MC servers...etc)" }
+            { "content": "_a_srv.record", "priority": 20, "weight": 10, "ttl": "auto", "port": 5061, "target": "record.anydomain.tld (points to server, VoIP servers, MC servers...etc)" }
         ]
     },
  "proxy": "false/true ([REQUIRED] Choose if you want the proxy that cloudflare offers [COULD NOT WORK ON THE MAJORITY OF THE SERVICES, USE AT YOUR OWN RISK]. (IF YOU WANT TO REGISTER THE NAME YOU WANT WITH EVERY DOMAIN IN ONE SINGLE FILE YOU CAN USE 'complete.template.json' AS REFERENCE))" 
