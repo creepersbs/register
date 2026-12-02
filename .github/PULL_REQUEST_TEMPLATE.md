@@ -6,32 +6,31 @@
 - [ ] New Subdomain Request
 - [ ] Update / Change DNS Records
 - [ ] Change NS records
-- [ ] Other (explain below)
+- [ ] Other (I would suggest an Issue)
 
 ---
 
 # 👤 Your Information
 
 - **GitHub Username (required)**:  
-- **Email Address (required)**:  
+- **Email Address (required) [use an alias if you care about privacy]**:  
 - Discord Username (optional): 
 ---
 
 # 🌐 Subdomain Request Details
 
-- **Requested Subdomain** (e.g., `example.creepers.tld`):  
-- **TLD** (`.sbs` / `.cloud` / `.pro` / `.lol`):  
+- **Requested Subdomain (required)**:  
+- **TLD** (`creepers.sbs` / `creepers.cloud` / `creepers.pro` / `creepers.lol` / `a-dev.sbs`):  
 - **Custom NS Records** (if any):  
 
 ---
 
 # 📝 Description
 
-Please provide a detailed description of your request (required):
+Please provide a detailed description of your request below (required):
+_(Should contain: Purpose of the subdomain / Any existing infrastructure or website associated / Any special configuration or requirements)_
 
-- Purpose of the subdomain  
-- Any existing infrastructure or website associated  
-- Any special configuration or requirements  
+-
 
 ---
 
@@ -39,9 +38,10 @@ Please provide a detailed description of your request (required):
 
 By submitting this Pull Request, I confirm that:
 
-- [ ] I have read and agree to the [Terms of Service](https://github.com/creepersbs/register/blob/main/TERMS.md)  
+- [ ] I have read and agree to the [Terms of Service](https://docs.creepers.sbs/policies/terms-of-service)  and other [Policies](https://docs.creepers.sbs/policies)
+- [ ] I understand that this GitHub repo is completely public, meaning all files, emails, usernames, and DNS records submitted in this PR will be publicly visible (including in the Git commit history)
 - [ ] I understand that I am solely responsible for DNS configuration and content hosted on this subdomain  
-- [ ] All information provided is accurate and truthful  
+- [ ] All information provided is accurate and truthful
 
 *(Please check once again by putting and "x" between the [ ])*
 
