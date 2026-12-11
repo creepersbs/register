@@ -1,0 +1,21 @@
+{
+  "title": "naxyu",
+  "description": "Portal and Minecraft Bedrock server join page",
+  "domain": "creepers.sbs",
+  "subdomain": "naxyu",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/guiahrdouhiath",
+    "email": "antipinarufina565@gmail.com",
+    "discord": "@qegemon"
+  },
+  "record": {
+    "CNAME": "sitexyz.pages.dev"
+  },
+  "proxy": "false",
+  "domain_2": "creepers.lol",
+  "record_2": {
+    "CNAME": "sitexyz.pages.dev"
+  },
+  "proxy_2": "false"
+}
