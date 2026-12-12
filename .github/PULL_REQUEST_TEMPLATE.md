@@ -27,10 +27,10 @@
 
 # 📝 Description
 
-Please provide a detailed description of your request below (required):
+Please provide a detailed description of your request below (required): <br>
 _(Should contain: Purpose of the subdomain / Any existing infrastructure or website associated / Any special configuration or requirements)_
 
--
+- (EXPLAIN HERE)
 
 ---
 
