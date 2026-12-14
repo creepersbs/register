@@ -1,0 +1,15 @@
+{
+  "title": "Emerging Disciplines",
+  "description": "Personal website",
+  "domain": "creepers.sbs",
+  "subdomain": "fl",
+  "country_code": "none",
+  "owner": {
+    "github_user": "elowenmarsh",
+    "email": "elowenmarsh@muse.ai"
+  },
+  "proxy": false,
+  "record": {
+    "CNAME": "elowenmarsh.github.io"
+  }
+}
