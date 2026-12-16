@@ -4,9 +4,11 @@
   "domain": "creepers.sbs",
   "domain_2": "creepers.cloud",
   "domain_3": "creepers.pro",
+  "domain_4": "creepers.lol",
   "subdomain": "fl",
   "subdomain_2": "fl",
   "subdomain_3": "fl",
+  "subdomain_4": "nb",
   "country_code": "none",
   "owner": {
     "github_user": "elowenmarsh",
@@ -15,6 +17,7 @@
   "proxy": false,
   "proxy_2": false,
   "proxy_3": false,
+  "proxy_4": false,
   "record": {
     "CNAME": "elowenmarsh.github.io"
   },
@@ -22,6 +25,9 @@
     "CNAME": "elowenmarsh.github.io"
   },
   "record_3": {
+    "CNAME": "elowenmarsh.github.io"
+  },
+  "record_4": {
     "CNAME": "elowenmarsh.github.io"
   }
 }
