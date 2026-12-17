@@ -5,7 +5,8 @@
   "subdomain": "topaz",
   "country_code": "pl",
   "owner": {
-    "github_user": "https://github.com/nazarhktwitch"
+    "github_user": "https://github.com/nazarhktwitch",
+    "email": "nazarburlan2@gmail.com"
   },
   "record": {
     "CNAME": "nazarhktwitch.github.io"
