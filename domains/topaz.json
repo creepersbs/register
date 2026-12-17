@@ -1,0 +1,14 @@
+{
+  "title": "Topaz Bot",
+  "description": "A free Geometry Dash macro bot, made to make your life better.",
+  "domain": "creepers.lol",
+  "subdomain": "topaz",
+  "country_code": "pl",
+  "owner": {
+    "github_user": "https://github.com/nazarhktwitch"
+  },
+  "record": {
+    "CNAME": "nazarhktwitch.github.io"
+  },
+  "proxy": "false"
+}
