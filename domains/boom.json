@@ -1,0 +1,16 @@
+{
+  "title": "boom",
+  "description": "Personal links page",
+  "domain": "creepers.cloud",
+  "subdomain": "boom",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/guiahrdouhiath",
+    "email": "antipinarufina565@gmail.com",
+    "discord": "@qegemon"
+  },
+  "record": {
+    "CNAME": "guiahrdouhiath.github.io"
+  },
+  "proxy": "false"
+}
