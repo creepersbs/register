@@ -1,0 +1,21 @@
+{
+  "title": "m4x9k2q7z5",
+  "description": "Mail forwarding",
+  "domain": "creepers.sbs",
+  "subdomain": "m4x9k2q7z5",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/360zw-bot",
+    "email": "h1q8z6ktq1@ae3650.xyz"
+  },
+  "record": {
+    "MX": [
+      "mx1.forwardemail.net",
+      "mx2.forwardemail.net"
+    ],
+    "TXT": [
+      "forward-email=h1q8z6ktq1@ae3650.xyz"
+    ]
+  },
+  "proxy": "false"
+}
