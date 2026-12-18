@@ -1,0 +1,27 @@
+{
+  "title": "Emerging Disciplines",
+  "description": "Personal website",
+  "domain": "creepers.sbs",
+  "domain_2": "creepers.cloud",
+  "domain_3": "creepers.pro",
+  "subdomain": "fl",
+  "subdomain_2": "fl",
+  "subdomain_3": "fl",
+  "country_code": "none",
+  "owner": {
+    "github_user": "elowenmarsh",
+    "email": "elowenmarsh@muse.ai"
+  },
+  "proxy": false,
+  "proxy_2": false,
+  "proxy_3": false,
+  "record": {
+    "CNAME": "elowenmarsh.github.io"
+  },
+  "record_2": {
+    "CNAME": "elowenmarsh.github.io"
+  },
+  "record_3": {
+    "CNAME": "elowenmarsh.github.io"
+  }
+}
