@@ -1,0 +1,26 @@
+{
+  "title": "RUSSCRAFT",
+  "description": "Minecraft server RUSSCRAFT on Aternos",
+  "domain": "creepers.sbs",
+  "subdomain": "russcraft",
+  "country_code": "none",
+  "owner": {
+    "github_user": "ponkik392-lgtm",
+    "email": "ponkik392@gmail.com",
+    "discord": ""
+  },
+  "record": {
+    "A": "0.0.0.0",
+    "SRV": [
+      {
+        "content": "_minecraft._tcp.russcraft",
+        "priority": 0,
+        "weight": 5,
+        "ttl": "auto",
+        "port": "60099",
+        "target": "RUSSCRAFT.aternos.me"
+      }
+    ]
+  },
+  "proxy": false
+}
