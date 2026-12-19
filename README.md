@@ -78,11 +78,11 @@ It allows developers, Minecraft players, and server owners to personalize their 
 
 ---
 
-## 📜 Terms of Service (updated [04-17-2026](https://github.com/creepersbs/register/blob/main/changelogs/04-17-2026.md))
+## 📜 Terms of Service (updated [12-19-2026])
 
 > [!WARNING]  
-> By using the service, you **automatically agree** to the Terms of Service.  
-> [**Click here to read them**](https://github.com/creepersbs/register/blob/main/TERMS.md) - [**DOCS VERSION**](https://docs.creepers.sbs/policies/terms-of-service)
+> By using the service, you **have to agree** to the Terms of Service.  
+> [**Click here to read them on the official Documentation**](https://docs.creepers.sbs/policies/terms-of-service)
 
 ---
 
@@ -91,7 +91,7 @@ It allows developers, Minecraft players, and server owners to personalize their 
 If you encounter issues, need help or you want to transfer your subdomain to another account:
 
 - Open a GitHub Issue: [**here**](https://github.com/creepersbs/register/issues/new/choose)
-- ~Contact Form: [**here**](https://creeperhub.net/contact) *(must choose Email or Discord; Discord requires joining the official server)*~ - **WEBSITE IN MAINTENANCE**
+- ~Contact Form: [**here**](https://creeperhub.net/contact) *(must choose Email or Discord; Discord requires joining the official server)*~ - **WEBSITE IN MAINTENANCE, use Discord**
 - Discord server: [**Join here**](https://creepers.sbs/discord) - **ATM USE DISCORD TICKETS/MODMAIL**
 - High-risk security / DMCA / takedown requests: [**GitHub profile**](https://github.com/giocoliere)
 
@@ -109,6 +109,6 @@ creepers.sbs is another free subdomain provider. Others include:
 | [**thedev.id**](https://thedev.id/) | [**Free4Dev**](https://free-for.dev/#/?id=domain) |
 | [**rweb.site**](https://rweb.site) | [**us.kg**](https://nic.us.kg) |
 | [**foo.ng**](https://foo.ng) | [**is-epic.me**](https://github.com/is-cool-me/register) |
-| [**ngo.us**](https://nic.ngo.us/) | [**More**](https://github.com/abint7/free-domains?tab=readme-ov-file) |
+| [**ngo.us**](https://nic.ngo.us/) | [**More**](https://github.com/topics/free-subdomain) |
 
 ---
