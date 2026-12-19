@@ -1,0 +1,18 @@
+{   "title": "Old creepers.sbs website",
+    "description": "Old creepers.sbs website, hosted on github pages",
+    "domain": "creepers.sbs",
+    "subdomain": "old",
+
+"country_code": "none",
+
+    
+  "owner": {
+        "github_user": "https://github.com/creepersbs",
+        "email": "hello@creepers.sbs",
+    },
+                                                                                                       
+    "record": {
+"spare_record": ["none"], 
+        "CNAME": "creepersbs.github.io"  
+    },
+ "proxy": "false"
