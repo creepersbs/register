@@ -1,0 +1,16 @@
+{
+  "title": "Nahid Ahmed",
+  "description": "Portfolio website for Nahid Ahmed, builder of Telegram bots, WhatsApp bots, websites and mobile apps. Live at https://nahidahmed.vercel.app",
+  "domain": "creepers.sbs",
+  "subdomain": "nahid",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/nahidahmed3799-dot",
+    "email": "nahid.ahmed.3799@gmail.com"
+  },
+  "record": {
+    "spare_record": ["none"],
+    "CNAME": "nahidahmed.vercel.app"
+  },
+  "proxy": "false"
+}
