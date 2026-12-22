@@ -1,0 +1,18 @@
+{
+  "title": "QING Lab",
+  "description": "Personal developer portal and open-source documentation.",
+  "domain": "creepers.sbs",
+  "subdomain": "qinglab",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/Huangqingsen021110",
+    "email": "h13110981083@gmail.com"
+  },
+  "record": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy": false
+}
