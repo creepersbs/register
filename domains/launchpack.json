@@ -1,0 +1,15 @@
+{
+  "title": "LaunchPack",
+  "description": "LaunchPack turns one product URL into a launch kit for launch directories: taglines, descriptions, a screenshot, brand colours, categories, tags and a submission checklist.",
+  "domain": "creepers.lol",
+  "subdomain": "launchpack",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/samififteen",
+    "email": "tankerman14126@gmail.com"
+  },
+  "record": {
+    "CNAME": "launchpack-8lqu.onrender.com"
+  },
+  "proxy": "false"
+}
