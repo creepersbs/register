@@ -1,0 +1,15 @@
+{
+  "title": "Krishna's Projects",
+  "description": "Personal project hub for my open-source projects (OmniChat, SyncBeat and more).",
+  "domain": "creepers.sbs",
+  "subdomain": "krisnasproject",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/royk6376-eng",
+    "email": "358354557+royk6376-eng@users.noreply.github.com"
+  },
+  "record": {
+    "CNAME": "royk6376-eng.github.io"
+  },
+  "proxy": false
+}
