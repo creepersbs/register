@@ -1,0 +1,42 @@
+{
+  "title": "QING",
+  "description": "Personal developer homepage and project showcase for QING.",
+  "domain": "creepers.sbs",
+  "subdomain": "qing",
+  "country_code": "none",
+  "owner": {
+    "github_user": "https://github.com/Huangqingsen021110",
+    "email": "h13110981083@gmail.com"
+  },
+  "record": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy": false,
+  "domain_2": "creepers.cloud",
+  "record_2": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy_2": false,
+  "domain_3": "creepers.pro",
+  "record_3": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy_3": false,
+  "domain_4": "creepers.lol",
+  "record_4": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy_4": false
+}
