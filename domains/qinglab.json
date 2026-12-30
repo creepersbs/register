@@ -14,5 +14,29 @@
     ],
     "CNAME": "huangqingsen021110.github.io"
   },
-  "proxy": false
+  "proxy": false,
+  "domain_2": "creepers.cloud",
+  "record_2": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy_2": false,
+  "domain_3": "creepers.pro",
+  "record_3": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy_3": false,
+  "domain_4": "creepers.lol",
+  "record_4": {
+    "spare_record": [
+      "none"
+    ],
+    "CNAME": "huangqingsen021110.github.io"
+  },
+  "proxy_4": false
 }
